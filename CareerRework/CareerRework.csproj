@@ -8,7 +8,7 @@
 		<WarningsAsErrors>CS8600;CS8602;CS8603</WarningsAsErrors>
 
 		<!-- Spielpfad zentral; bei Bedarf per Directory.Build.props / Kommandozeile überschreiben -->
-		<DvManaged Condition="'$(DvManaged)' == ''">C:\GAMES\Steam\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
+		<DvManaged Condition="'$(DvManaged)' == ''">S:\SteamLibrary\steamapps\common\Derail Valley\DerailValley_Data\Managed</DvManaged>
 	</PropertyGroup>
 
 	<!-- Derail Valley + Unity (Private=false: Spiel-DLLs NICHT in den Build kopieren) -->

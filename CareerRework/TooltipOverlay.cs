@@ -1,4 +1,4 @@
-﻿//FILE:		TooltipOverlay.cs
+//FILE:		TooltipOverlay.cs
 
 using UnityEngine;
 

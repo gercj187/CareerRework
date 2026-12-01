@@ -1,4 +1,4 @@
-//FILE:		LicenseList.cs
+﻿//FILE:		LicenseList.cs
 
 using System;
 using System.Collections;

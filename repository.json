@@ -2,6 +2,12 @@
 	"Releases": [
 		{
 			"Id": "CareerRework",
+			"Version": "1.08.00",
+			"DownloadUrl": "https://github.com/gercj187/CareerRework/releases/download/CareerRework/CareerRework_v1.08.00.zip",
+			"changelog": "multiplayer client settings hotfix"
+		},
+		{
+			"Id": "CareerRework",
 			"Version": "1.07.01",
 			"DownloadUrl": "https://github.com/gercj187/CareerRework/releases/download/CareerRework/CareerRework_v1.07.01.zip"
 		}

@@ -1,9 +1,8 @@
 {
 	"Id": "CareerRework",
-	"Version": "1.07.01",
+	"Version": "1.08.00",
 	"DisplayName": "Career Rework",
 	"Author": "CJ187",
-	"Credits": "Coookie, NotAnOption and ChatGPT",
 	"AssemblyName": "CareerRework.dll",
 	"EntryMethod": "CareerRework.Main.Load",
 	"ManagerVersion": "0.27.2",
